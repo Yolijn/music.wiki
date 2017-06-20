@@ -58,6 +58,9 @@ I think the npm musicmetadata library should do the trick, if not other librarie
 I'm also thinking of using [https://www.npmjs.com/package/acoustid](https://www.npmjs.com/package/acoustid) based on the realy extensive [https://musicbrainz.org](https://musicbrainz.org) database of music metadata.
 For example by installing the local dependency with ````brew install chromaprint````. **Note**: it takes a while!
 
+And you need application fingerprint. To create an application, login to [http://acoustid.org](http://acoustid.org) and go to [https://acoustid.org/my-applications](https://acoustid.org/my-applications). 
+Note: This is not the same thing as [https://acoustid.org/api-key](https://acoustid.org/api-key). You don't need to create a user-key for retrieving data.
+
 Artist and album info:
 [https://www.npmjs.com/package/music-md](https://www.npmjs.com/package/music-md)
 
