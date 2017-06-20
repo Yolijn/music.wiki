@@ -55,7 +55,7 @@ I think the npm musicmetadata library should do the trick, if not other librarie
 **Update**: musicmetadata seems to work for basic metadata retrieval. I just need to wrap it in a promise to return the whole metadata json for a track in one go.
 
 I'm also thinking of using [https://www.npmjs.com/package/acoustid](https://www.npmjs.com/package/acoustid) based on the realy extensive [https://musicbrainz.org](https://musicbrainz.org) database of music metadata.
-Currently installing the local dependency ````brew install chromaprint````.
+For example by installing the local dependency with ````brew install chromaprint````. Note: it takes a while!
 
 Artist and album info:
 [https://www.npmjs.com/package/music-md](https://www.npmjs.com/package/music-md)
