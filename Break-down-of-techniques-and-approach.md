@@ -52,6 +52,7 @@ We can either use the normal [fs.readdir](https://nodejs.org/api/fs.html#fs_fs_r
 ### Metadata of music files
 I think the npm musicmetadata library should do the trick, if not other libraries are out there. Musicmetadata is a somewhat regularly used one, and trying this one first will hopefully give more insight in nescassary features.
 [https://www.npmjs.com/package/musicmetadata](https://www.npmjs.com/package/musicmetadata)
+
 **Update**: musicmetadata seems to work for basic metadata retrieval. I just need to wrap it in a promise to return the whole metadata json for a track in one go.
 
 I'm also thinking of using [https://www.npmjs.com/package/acoustid](https://www.npmjs.com/package/acoustid) based on the realy extensive [https://musicbrainz.org](https://musicbrainz.org) database of music metadata.
